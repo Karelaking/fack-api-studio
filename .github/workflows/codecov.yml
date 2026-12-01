@@ -14,6 +14,9 @@ permissions:
 jobs:
   test:
     runs-on: ubuntu-latest
+    env:
+      # .npmrc sets store-dir=/node_modules, which pnpm 10 honors and the runner can't write
+      npm_config_store_dir: /home/runner/.pnpm-store
     permissions:
       contents: read
       pull-requests: write
