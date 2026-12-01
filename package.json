@@ -43,6 +43,8 @@
     "@pikaicons/core-free": "^0.1.0",
     "@pikaicons/react": "^0.1.0",
     "@tanstack/react-virtual": "^3.14.26",
+    "@ui-sdk/core": "0.1.0-beta.20",
+    "@ui-sdk/react": "0.1.0-beta.20",
     "@vercel/analytics": "^2.0.1",
     "@vercel/speed-insights": "^2.1.0",
     "@xyflow/react": "^12.12.1",
