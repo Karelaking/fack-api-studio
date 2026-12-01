@@ -122,7 +122,7 @@ jobs:
           llm_use_anthropic: 'false'
           # The action defaults to an Anthropic-style
           # `thinking` body field; GitHub Models is OpenAI-style, so send none.
-          llm_extra_body: '{}'
+          llm_extra_body: '{"stream": true}'
           # Surface provider errors in the job log.
           stream_progress: 'true'
           # For issue_comment triggers, pass the resolved refs; for
