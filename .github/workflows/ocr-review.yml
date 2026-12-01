@@ -123,6 +123,8 @@ jobs:
           # The action defaults to an Anthropic-style
           # `thinking` body field; GitHub Models is OpenAI-style, so send none.
           llm_extra_body: '{}'
+          # Surface provider errors in the job log.
+          stream_progress: 'true'
           # For issue_comment triggers, pass the resolved refs; for
           # pull_request_target the action resolves them from the event.
           base_ref: ${{ steps.pr-context.outputs.base_ref }}
