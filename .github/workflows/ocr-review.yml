@@ -120,8 +120,8 @@ jobs:
           llm_auth_token: ${{ secrets.GITHUB_TOKEN }}
           llm_model: ${{ vars.OCR_LLM_MODEL || 'openai/gpt-4.1' }}
           llm_use_anthropic: 'false'
-          # GitHub Models rejects the action's default Anthropic-style
-          # `thinking` body field, so send no extra body.
+          # The action defaults to an Anthropic-style
+          # `thinking` body field; GitHub Models is OpenAI-style, so send none.
           llm_extra_body: '{}'
           # For issue_comment triggers, pass the resolved refs; for
           # pull_request_target the action resolves them from the event.
