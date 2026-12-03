@@ -133,6 +133,11 @@ export default function RootLayout({
     >
       <head>
         <link rel="image_src" href={`${defaultSiteUrl}/og-image.jpg`} />
+        <script
+          defer
+          src="https://cloud.umami.is/script.js"
+          data-website-id="8d403148-e573-4194-9723-8b80e92c524b"
+        />
         {/*
           Blocking inline script: sets the theme class before the browser
           paints, avoiding a flash of the default (light) theme.
