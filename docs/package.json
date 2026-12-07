@@ -10,11 +10,11 @@
   },
   "dependencies": {
     "cn": "^0.5.2",
-    "fumadocs-core": "16.18.0",
-    "fumadocs-mdx": "15.5.0",
+    "fumadocs-core": "16.19.10",
+    "fumadocs-mdx": "15.6.5",
     "fumadocs-ui": "npm:@fumadocs/base-ui@16.15.12",
-    "lucide-react": "^1.69.0",
-    "next": "16.4.5",
+    "lucide-react": "^1.87.0",
+    "next": "16.5.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },
